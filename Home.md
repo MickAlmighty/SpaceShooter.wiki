@@ -2,6 +2,6 @@ Welcome to the SpaceShooter wiki!
 
 This is how the game looks.
 
-!(https://ibb.co/GCvBFrH)
+<a href="https://ibb.co/GCvBFrH"><img src="https://i.ibb.co/dk017Hm/space-Shooter-Promo.png" alt="space-Shooter-Promo" border="0" /></a>
 
-[url=https://ibb.co/HtqbsPz][img]https://i.ibb.co/CbQYZ97/space-Shooter-Promo.png[/img][/url]
+<a href="https://ibb.co/HtqbsPz"><img src="https://i.ibb.co/CbQYZ97/space-Shooter-Promo.png" alt="space-Shooter-Promo" border="0"></a>
